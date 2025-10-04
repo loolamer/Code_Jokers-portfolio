@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Code Jokers | Professional Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <nav class="container">
+            <a href="#" class="logo">
+                <img src="image/test-removebg-preview.png" alt="Code Jokers Logo">
+            </a>
+            <ul class="nav-links">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#portfolio">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-extra">
+                <div class="theme-switch-wrapper">
+                    <label class="theme-switch" for="checkbox">
+                        <input type="checkbox" id="checkbox" />
+                        <div class="slider round"></div>
+                    </label>
+                </div>
+                <div class="hamburger">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero" class="hero">
+            <div class="hero-content">
+                <h1>Your Websit Starts Here</h1>
+                <p>We build fast, responsive, and beautiful websites that make an impact.</p>
+                <a href="#contact" class="btn">Get In Touch</a>
+            </div>
+        </section>
+
+        <section id="about" class="about">
+            <div class="container reveal">
+                <h2 class="section-title">About Us</h2>
+                <div class="about-content">
+                    <p> At <strong> CODE JOKERS</strong> , We are a team of professional developers specializing in delivering high-quality websites that reflect your identity and enhance the user experience. For over three years, we have successfully earned the trust of our clients in the Egyptian and Saudi markets, with a full commitment to: * Quality and precision in implementation. * Meeting deadlines. * Continuous technical support. * Diverse experience with major companies. Our goal is your success. Contact us to begin your digital journey with confidence.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="services" class="services">
+            <div class="container reveal">
+                <h2 class="section-title">What We Offer</h2>
+                <div class="services-grid">
+                    <div class="service-card">
+                        <i class="fas fa-code"></i>
+                        <h3>Web Development</h3>
+                        <p>Building interactive web apps and sites using modern HTML, CSS, and JavaScript.</p>
+                    </div>
+                    <div class="service-card">
+                        <i class="fas fa-robot"></i>
+                        <h3> Full Marketing services</h3>
+                        <p>We create content. We create growth. Marketing and content. Guaranteed results.</p>
+                    </div>
+                    <div class="service-card">
+                        <i class="fas fa-palette"></i>
+                        <h3>UI/UX Design</h3>
+                        <p>Designing intuitive and engaging user experiences that focus on your goals and customer satisfaction.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="portfolio" class="portfolio">
+            <div class="container reveal">
+                <h2 class="section-title"><span>Part Of</span> Our Projects</h2>
+                <div class="portfolio-grid">
+                    
+                    <div class="portfolio-item" data-video-src="videos/video11.mp4">
+                        <img src="image/download (7).jpeg" alt="Project 1">
+                        <div class="play-icon"><i class="fas fa-play"></i></div>
+                        <div class="portfolio-info"><h3>AMD GROUP for markting </h3></div>
+                    </div>
+
+                    <div class="portfolio-item" data-video-src="videos/perfumes.mp4">
+                        <img src="https://images.unsplash.com/photo-1522252234503-e356532cafd5?w=800" alt="Project 2">
+                        <div class="play-icon"><i class="fas fa-play"></i></div>
+                        <div class="portfolio-info"><h3>Aroma Palace</h3></div>
+                    </div>
+
+                    <div class="portfolio-item" data-video-src="videos/car.mp4">
+                        <img src="https://images.unsplash.com/photo-1551033406-611cf9a28f67?w=800" alt="Project 3">
+                        <div class="play-icon"><i class="fas fa-play"></i></div>
+                        <div class="portfolio-info"><h3>Fandy Car</h3></div>
+                    </div>
+
+                    <div class="portfolio-item" data-video-src="videos/decore.mp4">
+                        <img src="https://images.unsplash.com/photo-1542744095-291d1f67b221?w=800" alt="Project 4">
+                        <div class="play-icon"><i class="fas fa-play"></i></div>
+                        <div class="portfolio-info"><h3>shatabha Campany</h3></div>
+                    </div>
+
+                    <div class="portfolio-item" data-video-src="videos/closes.mp4">
+                        <img src="https://images.unsplash.com/photo-1488190211105-8b0e65b80b4e?w=800" alt="Project 5">
+                        <div class="play-icon"><i class="fas fa-play"></i></div>
+                        <div class="portfolio-info"><h3>Neo Luxury</h3></div>
+                    </div>
+
+                    <div class="portfolio-item" data-video-src="videos/Untitled video - Made with Clipchamp.mp4">
+                        <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?w=800" alt="Project 6">
+                        <div class="play-icon"><i class="fas fa-play"></i></div>
+                        <div class="portfolio-info"><h3>Qasr Design</h3></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="contact" class="contact">
+            <div class="container reveal">
+                <h2 class="section-title">Let's Build Something Great</h2>
+                <p>Have a brilliant idea? Let's turn it into reality!</p>
+                <a href="mailto:alaaamer12365@gmail.com" class="btn">Send Us an Email</a>
+            </div>
+        </section>
+    </main>
+    
+    <div id="video-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <video id="modal-video-player" width="100%" controls>
+                <source src="" type="video/mp4">
+                متصفحك لا يدعم عرض الفيديوهات.
+            </video>
+        </div>
+    </div>
+
+    <a href="https://wa.me/01284335175" class="whatsapp-fab" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Code Jokers. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
